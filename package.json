@@ -1,0 +1,11 @@
+{
+  "name": "recipe-vibe",
+  "version": "1.0.0",
+  "description": "Social platform for foodies with AI-powered ingredient scaling.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
